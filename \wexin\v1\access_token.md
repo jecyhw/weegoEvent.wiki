@@ -7,14 +7,20 @@
 
     get
 
+***
+
 获取公众号的全局唯一票据
 
    获取公众号的全局唯一票据,详情请参见:https://mp.weixin.qq.com/wiki/15/54ce45d8d30b6bf6758f68d2e95bc627.html
-    
+ 
+***
+   
 请求参数
 
     无
 
+
+***
  
 返回结果
 json
