@@ -7,14 +7,20 @@
 
     get
 
+***
+
 获取公众号用于调用微信JS接口的临时票据
 
     获取公众号用于调用微信JS接口的临时票据,详情请参见:https://mp.weixin.qq.com/wiki/7/aaa137b55fb2e0456bf8dd9148dd613f.html#.E9.99.84.E5.BD.951-JS-SDK.E4.BD.BF.E7.94.A8.E6.9D.83.E9.99.90.E7.AD.BE.E5.90.8D.E7.AE.97.E6.B3.95
+
+***
     
 请求参数
 
     无
 
+
+***
  
 返回结果
 json
