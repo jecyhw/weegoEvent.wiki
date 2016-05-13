@@ -1,4 +1,4 @@
-    get /wechat/v1/access_token
+    get /weixin/v1/access_token
     获取公众号的全局唯一票据
     
 
