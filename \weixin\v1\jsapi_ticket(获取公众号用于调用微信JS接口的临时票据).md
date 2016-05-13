@@ -1,4 +1,4 @@
-    get /wexin/v1/jsapi_ticket
+    get /weixin/v1/jsapi_ticket
     获取公众号用于调用微信JS接口的临时票据
     
 
