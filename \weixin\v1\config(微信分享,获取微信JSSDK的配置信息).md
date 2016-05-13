@@ -1,4 +1,4 @@
-    get /wexin/v1/config
+    get /weixin/v1/config
     微信分享,获取微信JSSDK的配置信息
     
 
